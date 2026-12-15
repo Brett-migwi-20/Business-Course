@@ -1,0 +1,6 @@
+sympy
+pandas
+numpy
+matplotlib
+openpyxl
+scipy
